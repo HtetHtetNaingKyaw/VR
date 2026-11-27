@@ -1,0 +1,14 @@
+{
+  "name": "msme-showroom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tailwind CSS build tooling for the MSME Virtual Showroom project.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./static/css/src/input.css -o ./static/css/dist/styles.css --minify",
+    "watch:css": "tailwindcss -i ./static/css/src/input.css -o ./static/css/dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

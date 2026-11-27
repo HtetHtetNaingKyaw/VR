@@ -1,0 +1,6 @@
+-r base.txt
+
+pytest==8.4.2
+pytest-django==4.11.1
+coverage==7.11.0
+ruff==0.14.2
